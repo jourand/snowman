@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Pacifico|Cabin:400,700" rel="stylesheet" type="text/css">
+    <title>Build a Snowman</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>Build a Snowman</h1>
+      <p class="hint">Drag things onto the snowman. Drag them off to take them away.</p>
+    </header>
+
+    <main>
+      <div class="tray" id="tray-left"></div>
+
+      <div id="stage">
+        <!-- The snowman himself. It's drawn on a 400 x 600 grid. -->
+        <svg class="snowman" viewBox="0 0 400 600" aria-label="A plain snowman">
+          <!-- falling snow in the sky -->
+          <g fill="#fff" opacity="0.8">
+            <circle cx="40" cy="60" r="4"/><circle cx="120" cy="30" r="3"/>
+            <circle cx="330" cy="50" r="5"/><circle cx="370" cy="140" r="3"/>
+            <circle cx="30" cy="200" r="3"/><circle cx="350" cy="260" r="4"/>
+            <circle cx="70" cy="330" r="3"/><circle cx="260" cy="20" r="3"/>
+          </g>
+          <!-- the snowy ground -->
+          <ellipse cx="200" cy="610" rx="320" ry="90" fill="#fff"/>
+          <!-- three snowballs: bottom, middle, head -->
+          <!-- (a blue-gray ball behind each white one makes a soft shadow) -->
+          <g fill="#d3e3f1">
+            <circle cx="200" cy="455" r="115"/>
+            <circle cx="200" cy="295" r="85"/>
+            <circle cx="200" cy="165" r="62"/>
+          </g>
+          <g fill="#fff">
+            <circle cx="193" cy="449" r="106"/>
+            <circle cx="194" cy="290" r="78"/>
+            <circle cx="195" cy="161" r="56"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="tray" id="tray-right"></div>
+    </main>
+
+    <div class="buttons">
+      <button id="reset">Start over</button>
+      <a class="back" href="https://jessourand.com/projects.html">&larr; More of my projects</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
